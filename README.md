@@ -21,6 +21,7 @@ Repository structure
 1. phase1_pomdp                
 2. phase3_epomdp (Phase 2 in the inferself repository linked at the end)                   
 3. README.md
+4. The 7 grid configurations I used to test the model
 
 
 Data and code sources
